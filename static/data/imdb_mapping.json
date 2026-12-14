@@ -42581,6 +42581,13 @@
     "title": "Cherry and Virgin"
   },
   {
+    "kitsu_id": 50693,
+    "imdb_id": "tt48271213",
+    "title": "BLESS",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 50694,
     "imdb_id": "tt41047955",
     "title": "Grow Up Show: Himawari no Circus-dan",
@@ -43044,6 +43051,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 51019,
+    "imdb_id": "tt51405947",
+    "title": "YU-SANCHi! from YU-HACHi",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 51020,
     "imdb_id": "tt43691418",
     "title": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
@@ -43149,6 +43163,13 @@
     "title": "The Storm"
   },
   {
+    "kitsu_id": 51168,
+    "imdb_id": "tt50591156",
+    "title": "Spirit Circle",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 51189,
     "imdb_id": "tt27830613",
     "title": "The Lovers"
@@ -43167,6 +43188,13 @@
     "kitsu_id": 51200,
     "imdb_id": "tt33406999",
     "title": "Get Jiro!",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51208,
+    "imdb_id": "tt51097502",
+    "title": "Tsugumi Project",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -43193,6 +43221,13 @@
     "kitsu_id": 51227,
     "imdb_id": "tt43646017",
     "title": "MURCIÉLAGO",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51228,
+    "imdb_id": "tt52456113",
+    "title": "NABETAMA: Getting Shots on a Frying Pan",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -43226,6 +43261,13 @@
     "kitsu_id": 51258,
     "imdb_id": "tt39957390",
     "title": "Bass X Machina",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51263,
+    "imdb_id": "tt52995637",
+    "title": "Dao of the Bizarre Immortal",
     "fromSeason": 1,
     "fromEpisode": 1
   }
