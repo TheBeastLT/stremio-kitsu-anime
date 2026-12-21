@@ -33879,6 +33879,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 47986,
+    "imdb_id": "tt14061838",
+    "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 44394,
     "imdb_id": "tt14702778",
     "title": "Gekijouban Re: cycle of the Penguindrum - Movie 1"
@@ -40587,6 +40594,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 51071,
+    "imdb_id": "tt41278620",
+    "title": "Neko to Ryuu",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 49590,
     "imdb_id": "tt35955429",
     "title": "Shuumatsu Touring",
@@ -41231,6 +41245,11 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 49990,
+    "imdb_id": "tt37245656",
+    "title": "ghost - end of night"
+  },
+  {
     "kitsu_id": 49992,
     "imdb_id": "tt38969275",
     "title": "The Demon King's Daughter is Too Kind!!",
@@ -41803,6 +41822,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 50355,
+    "imdb_id": "tt48276204",
+    "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 50356,
     "imdb_id": "tt48278179",
     "title": "Kakunaru Ue wa",
@@ -41867,6 +41893,13 @@
     "kitsu_id": 50382,
     "imdb_id": "tt36592995",
     "title": "Eiga Odekake Kozame Tokai no Otomodachi"
+  },
+  {
+    "kitsu_id": 50386,
+    "imdb_id": "tt50623895",
+    "title": "Code Geass: Hoshi Oi no Aspar",
+    "fromSeason": 1,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 50391,
@@ -42442,9 +42475,23 @@
     "title": "Mahouka Koukou no Rettousei: Yotsuba Keishou-hen"
   },
   {
+    "kitsu_id": 50605,
+    "imdb_id": "tt48277224",
+    "title": "Multi-mind Mayhem",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 50607,
     "imdb_id": "tt43691383",
     "title": "Tensei Goblin Dakedo Shitsumon Aru?",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 50609,
+    "imdb_id": "tt48279319",
+    "title": "Reincarnated on a World of Roleplaying Game Dan-Katsu a Gamer Starts a New Game of \"Advices to Progress Through the Dungeons\"",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -42565,6 +42612,13 @@
     "kitsu_id": 50675,
     "imdb_id": "tt27497321",
     "title": "Panlong",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 50682,
+    "imdb_id": "tt48280888",
+    "title": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -43072,6 +43126,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 51025,
+    "imdb_id": "tt48280040",
+    "title": "SSS-Class Revival Hunter",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 51027,
     "imdb_id": "tt37438451",
     "title": "Pretty Pretty Please I Don't Want To Be A Magical Girl",
@@ -43192,6 +43253,20 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 51201,
+    "imdb_id": "tt49320202",
+    "title": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51207,
+    "imdb_id": "tt43691483",
+    "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 51208,
     "imdb_id": "tt51097502",
     "title": "Tsugumi Project",
@@ -43202,6 +43277,20 @@
     "kitsu_id": 51217,
     "imdb_id": "tt45120312",
     "title": "Giant Ojou-sama",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51221,
+    "imdb_id": "tt49560901",
+    "title": "Wound & Bandage",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51223,
+    "imdb_id": "tt43691476",
+    "title": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -43249,6 +43338,13 @@
     "kitsu_id": 51236,
     "imdb_id": "tt43691488",
     "title": "The Fledgling Demon Lord's Starter Shop",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51237,
+    "imdb_id": "tt48270590",
+    "title": "Because I, the True Saint, Was Banished, That Country Is Done For!",
     "fromSeason": 1,
     "fromEpisode": 1
   },
