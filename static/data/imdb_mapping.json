@@ -221,7 +221,7 @@
   },
   {
     "kitsu_id": 15,
-    "imdb_id": "tt0878037",
+    "imdb_id": "tt0878036",
     "fanartLogoId": "2841",
     "title": "School Rumble",
     "fromSeason": 1,
@@ -229,7 +229,7 @@
   },
   {
     "kitsu_id": 750,
-    "imdb_id": "tt0878037",
+    "imdb_id": "tt0878036",
     "fanartLogoId": "91074",
     "title": "School Rumble",
     "fromSeason": 2,
@@ -237,7 +237,7 @@
   },
   {
     "kitsu_id": 476,
-    "imdb_id": "tt0878037",
+    "imdb_id": "tt0878036",
     "fanartLogoId": "90880",
     "title": "School Rumble",
     "fromSeason": 0,
@@ -245,11 +245,12 @@
   },
   {
     "kitsu_id": 3413,
-    "imdb_id": "tt0878037",
+    "imdb_id": "tt0878036",
     "fanartLogoId": "90881",
     "title": "School Rumble",
     "fromSeason": 0,
-    "fromEpisode": 3
+    "fromEpisode": 3,
+    "imdbEpisodes": [3, 4]
   },
   {
     "kitsu_id": 16,
@@ -438,6 +439,13 @@
     "imdb_id": "tt0339953",
     "title": "Bluer Than Indigo",
     "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 361,
+    "imdb_id": "tt0339953",
+    "title": "Bluer Than Indigo",
+    "fromSeason": 2,
     "fromEpisode": 1
   },
   {
@@ -880,8 +888,10 @@
   },
   {
     "kitsu_id": 79,
-    "imdb_id": "tt0431562",
-    "title": "Pretear"
+    "imdb_id": "tt0429414",
+    "title": "Prétear",
+    "fromSeason": 1,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 80,
@@ -1543,10 +1553,10 @@
   },
   {
     "kitsu_id": 406,
-    "imdb_id": "tt0983133",
+    "imdb_id": "tt0366848",
     "title": "Please Teacher!",
-    "fromSeason": 1,
-    "fromEpisode": 13
+    "fromSeason": 0,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 173,
@@ -1954,6 +1964,13 @@
     "kitsu_id": 218,
     "imdb_id": "tt0331743",
     "title": "Gravitation"
+  },
+  {
+    "kitsu_id": 466,
+    "imdb_id": "tt0331743",
+    "title": "Gravitation",
+    "fromSeason": 0,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 219,
@@ -2903,8 +2920,10 @@
   },
   {
     "kitsu_id": 325,
-    "imdb_id": "tt1485728",
-    "title": "Iriya no sora, UFO no natsu"
+    "imdb_id": "tt32034838",
+    "title": "Sky of Iriya, Summer of UFO",
+    "fromSeason": 1,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 326,
@@ -3100,11 +3119,6 @@
     "title": "Escaflowne: The Movie"
   },
   {
-    "kitsu_id": 361,
-    "imdb_id": "tt0398413",
-    "title": "Bluer Than Indigo: Fate"
-  },
-  {
     "kitsu_id": 362,
     "imdb_id": "tt0434685",
     "title": "Gantz",
@@ -3202,8 +3216,10 @@
   },
   {
     "kitsu_id": 381,
-    "imdb_id": "tt1877179",
-    "title": "Ragnarok: The Animation"
+    "imdb_id": "tt0446584",
+    "title": "Ragnarok: The Animation",
+    "fromSeason": 1,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 382,
@@ -3871,11 +3887,6 @@
     "kitsu_id": 465,
     "imdb_id": "tt0294091",
     "title": "The Glass Mask"
-  },
-  {
-    "kitsu_id": 466,
-    "imdb_id": "tt0776778",
-    "title": "Gravitation: Lyrics of Love"
   },
   {
     "kitsu_id": 467,
@@ -6070,9 +6081,18 @@
     "title": "Le Chevalier D'Eon"
   },
   {
+    "kitsu_id": 907,
+    "imdb_id": "tt0251816",
+    "title": "Sorcerous Stabber Orphen",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 908,
-    "imdb_id": "tt3656742",
-    "title": "Sorcerous Stabber Orphen: Revenge"
+    "imdb_id": "tt0251816",
+    "title": "Sorcerous Stabber Orphen",
+    "fromSeason": 2,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 911,
@@ -7175,8 +7195,8 @@
   },
   {
     "kitsu_id": 1324,
-    "imdb_id": "tt0366310",
-    "title": "City Hunter: The Motion Picture"
+    "imdb_id": "tt0159361",
+    "title": "City Hunter: Goodbye My Sweetheart"
   },
   {
     "kitsu_id": 1325,
@@ -8830,6 +8850,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 2646,
+    "imdb_id": "tt1690397",
+    "title": "Tomorrow's Joe",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 2179,
     "imdb_id": "tt1125577",
     "title": "Kodomo no jikan",
@@ -9130,8 +9157,8 @@
   },
   {
     "kitsu_id": 2351,
-    "imdb_id": "tt7162308",
-    "title": "Armored Trooper VOTOMS: Shining Heresy",
+    "imdb_id": "tt0183848",
+    "title": "Armored Trooper Votoms: Brilliantly Shining Heresy",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -9218,8 +9245,10 @@
   },
   {
     "kitsu_id": 2360,
-    "imdb_id": "tt1156240",
-    "title": "Ghost Hound"
+    "imdb_id": "tt1097194",
+    "title": "Ghost Hound",
+    "fromSeason": 1,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 2366,
@@ -9247,42 +9276,42 @@
   },
   {
     "kitsu_id": 2369,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "title": "Goodbye, Mr. Despair",
     "fromSeason": 1,
     "fromEpisode": 1
   },
   {
     "kitsu_id": 2871,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "title": "Goodbye, Mr. Despair",
     "fromSeason": 2,
     "fromEpisode": 1
   },
   {
     "kitsu_id": 4537,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "title": "Goodbye, Mr. Despair",
     "fromSeason": 3,
     "fromEpisode": 1
   },
   {
     "kitsu_id": 3832,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "title": "Goodbye, Mr. Despair",
     "fromSeason": 0,
     "fromEpisode": 3
   },
   {
     "kitsu_id": 4847,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "title": "Goodbye, Mr. Despair",
     "fromSeason": 0,
     "fromEpisode": 6
   },
   {
     "kitsu_id": 6196,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "title": "Goodbye, Mr. Despair",
     "fromSeason": 0,
     "fromEpisode": 8
@@ -9495,13 +9524,6 @@
     "title": "Ibarado time"
   },
   {
-    "kitsu_id": 2646,
-    "imdb_id": "tt5765272",
-    "title": "Tomorrow's Joe 2",
-    "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
     "kitsu_id": 2647,
     "imdb_id": "tt1690442",
     "title": "Tomorrow's Joe 2 (Movie)"
@@ -9661,9 +9683,16 @@
   },
   {
     "kitsu_id": 2706,
-    "imdb_id": "tt1821149",
+    "imdb_id": "tt1161684",
     "title": "Rosario + Vampire",
     "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 3529,
+    "imdb_id": "tt1161684",
+    "title": "Rosario + Vampire",
+    "fromSeason": 2,
     "fromEpisode": 1
   },
   {
@@ -10691,13 +10720,6 @@
     "imdb_id": "tt3982472",
     "title": "Hareluya II BØY",
     "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 3529,
-    "imdb_id": "tt1821149",
-    "title": "Rosario + Vampire",
-    "fromSeason": 2,
     "fromEpisode": 1
   },
   {
@@ -11773,8 +11795,8 @@
   },
   {
     "kitsu_id": 4797,
-    "imdb_id": "tt7412514",
-    "title": "Jump Festa 2008 Special"
+    "imdb_id": "tt15208134",
+    "title": "Gintama: Shiroyasha Kôtan"
   },
   {
     "kitsu_id": 4805,
@@ -15373,6 +15395,48 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 42503,
+    "imdb_id": "tt10384610",
+    "title": "Scissor Seven",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 42969,
+    "imdb_id": "tt10384610",
+    "title": "Scissor Seven",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 43905,
+    "imdb_id": "tt10384610",
+    "title": "Scissor Seven",
+    "fromSeason": 3,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 46919,
+    "imdb_id": "tt10384610",
+    "title": "Scissor Seven",
+    "fromSeason": 4,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 49223,
+    "imdb_id": "tt10384610",
+    "title": "Scissor Seven",
+    "fromSeason": 5,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 42504,
+    "imdb_id": "tt10384610",
+    "title": "Scissor Seven",
+    "fromSeason": 0,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 43827,
     "imdb_id": "tt21104776",
     "title": "Aikatsu Planet!",
@@ -16424,8 +16488,8 @@
   },
   {
     "kitsu_id": 7682,
-    "imdb_id": "tt3392330",
-    "title": "Short Peace"
+    "imdb_id": "tt16648788",
+    "title": "A Farewell to Weapons"
   },
   {
     "kitsu_id": 7768,
@@ -16859,8 +16923,8 @@
   },
   {
     "kitsu_id": 7761,
-    "imdb_id": "tt4744926",
-    "title": "Tonari no Seki kun",
+    "imdb_id": "tt3296884",
+    "title": "Tonari no Seki-kun: The Master of Killing Time",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -17958,16 +18022,23 @@
     "fromEpisode": 1
   },
   {
-    "kitsu_id": 44397,
-    "imdb_id": "tt15497404",
-    "title": "Mahouka Koukou no Rettousei: Tsuioku Hen"
-  },
-  {
     "kitsu_id": 8057,
-    "imdb_id": "tt3399712",
+    "imdb_id": "tt3399706",
     "title": "Hamatora",
     "fromSeason": 1,
     "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 8523,
+    "imdb_id": "tt3399706",
+    "title": "Hamatora",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 44397,
+    "imdb_id": "tt15497404",
+    "title": "Mahouka Koukou no Rettousei: Tsuioku Hen"
   },
   {
     "kitsu_id": 8060,
@@ -18321,7 +18392,7 @@
   },
   {
     "kitsu_id": 8246,
-    "imdb_id": "tt3615768",
+    "imdb_id": "tt3592708",
     "title": "Blue Spring Ride",
     "fromSeason": 1,
     "fromEpisode": 1
@@ -18784,13 +18855,6 @@
     "fromEpisode": 1
   },
   {
-    "kitsu_id": 8523,
-    "imdb_id": "tt3399712",
-    "title": "Hamatora",
-    "fromSeason": 2,
-    "fromEpisode": 1
-  },
-  {
     "kitsu_id": 8531,
     "imdb_id": "tt3837248",
     "title": "Love Live! The School Idol Movie"
@@ -18842,14 +18906,14 @@
   },
   {
     "kitsu_id": 8607,
-    "imdb_id": "tt3989670",
+    "imdb_id": "tt3532752",
     "title": "Trinity Seven",
     "fromSeason": 1,
     "fromEpisode": 1
   },
   {
     "kitsu_id": 10014,
-    "imdb_id": "tt3989670",
+    "imdb_id": "tt3532752",
     "title": "Trinity Seven",
     "fromSeason": 0,
     "fromEpisode": 1
@@ -21272,11 +21336,6 @@
     "fromEpisode": 1
   },
   {
-    "kitsu_id": 42006,
-    "imdb_id": "tt11285348",
-    "title": "Re: Zero kara Hajimeru Isekai Seikatsu: Hyouketsu no Kizuna"
-  },
-  {
     "kitsu_id": 11210,
     "imdb_id": "tt5861440",
     "title": "Servamp"
@@ -22240,13 +22299,6 @@
     "fromEpisode": 1
   },
   {
-    "kitsu_id": 11579,
-    "imdb_id": "tt6016316",
-    "title": "Danganronpa 3: The End of Hope's Peak Academy - Future Arc",
-    "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
     "kitsu_id": 11580,
     "imdb_id": "tt0278238",
     "title": "Samurai Jack",
@@ -22757,6 +22809,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 8658,
+    "imdb_id": "tt1300176",
+    "title": "Strike Witches",
+    "fromSeason": 0,
+    "fromEpisode": 9
+  },
+  {
     "kitsu_id": 11887,
     "imdb_id": "tt6354120",
     "title": "Brave Witches",
@@ -22767,11 +22826,6 @@
     "kitsu_id": 5851,
     "imdb_id": "tt2322603",
     "title": "Strike Witches the Movie"
-  },
-  {
-    "kitsu_id": 8658,
-    "imdb_id": "tt5542418",
-    "title": "Strike Witches: Operation Victory Arrow"
   },
   {
     "kitsu_id": 11855,
@@ -23225,9 +23279,25 @@
     "title": "The Highschool Life of a Fudanshi"
   },
   {
+    "kitsu_id": 11579,
+    "imdb_id": "tt6016316",
+    "title": "Danganronpa 3: The End of Hope's Peak Academy",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 12105,
-    "imdb_id": "tt6027642",
-    "title": "Danganronpa 3: The End of Hope's Peak Academy - Despair Arc"
+    "imdb_id": "tt6016316",
+    "title": "Danganronpa 3: The End of Hope's Peak Academy",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 12554,
+    "imdb_id": "tt6016316",
+    "title": "Danganronpa 3: The End of Hope's Peak Academy",
+    "fromSeason": 3,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 12117,
@@ -23983,13 +24053,6 @@
     "imdb_id": "tt2909936",
     "title": "The Eccentric Family",
     "fromSeason": 2,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 12554,
-    "imdb_id": "tt6100248",
-    "title": "Danganronpa 3: The End of Hope's Peak Academy - Hope Arc",
-    "fromSeason": 1,
     "fromEpisode": 1
   },
   {
@@ -27554,8 +27617,8 @@
   },
   {
     "kitsu_id": 41131,
-    "imdb_id": "tt5619276",
-    "title": "Last Period",
+    "imdb_id": "tt31180254",
+    "title": "Last Period: the journey to the end of the despair",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -28048,7 +28111,7 @@
   },
   {
     "kitsu_id": 44390,
-    "imdb_id": "tt14882302",
+    "imdb_id": "tt31497548",
     "title": "Demon Slayer: Kimetsu no Yaiba - The Hashira Meeting Arc"
   },
   {
@@ -28550,8 +28613,8 @@
   },
   {
     "kitsu_id": 41991,
-    "imdb_id": "tt10472884",
-    "title": "Rascal Does Not Dream of Bunny Girl Senpai The Movie"
+    "imdb_id": "tt9881586",
+    "title": "Rascal Does Not Dream of a Dreaming Girl"
   },
   {
     "kitsu_id": 46530,
@@ -28615,6 +28678,11 @@
     "kitsu_id": 42004,
     "imdb_id": "tt9585568",
     "title": "Grimms Notes The Animation"
+  },
+  {
+    "kitsu_id": 42006,
+    "imdb_id": "tt10112232",
+    "title": "Re: Zero kara Hajimeru Isekai Seikatsu: Hyouketsu no Kizuna"
   },
   {
     "kitsu_id": 42008,
@@ -29737,6 +29805,27 @@
     "title": "NiNoKuni"
   },
   {
+    "kitsu_id": 42277,
+    "imdb_id": "tt11821792",
+    "title": "My Next Life as a Villainess: All Routes Lead to Doom!",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 43238,
+    "imdb_id": "tt11821792",
+    "title": "My Next Life as a Villainess: All Routes Lead to Doom!",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 44910,
+    "imdb_id": "tt11821792",
+    "title": "My Next Life as a Villainess: All Routes Lead to Doom!",
+    "fromSeason": 0,
+    "fromEpisode": 8
+  },
+  {
     "kitsu_id": 42278
   },
   {
@@ -30273,48 +30362,6 @@
     "fromEpisode": 2
   },
   {
-    "kitsu_id": 42503,
-    "imdb_id": "tt11503082",
-    "title": "Scissor Seven",
-    "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 42969,
-    "imdb_id": "tt11503082",
-    "title": "Scissor Seven",
-    "fromSeason": 2,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 43905,
-    "imdb_id": "tt11503082",
-    "title": "Scissor Seven",
-    "fromSeason": 3,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 46919,
-    "imdb_id": "tt11503082",
-    "title": "Scissor Seven",
-    "fromSeason": 4,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 49223,
-    "imdb_id": "tt11503082",
-    "title": "Scissor Seven",
-    "fromSeason": 5,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 42504,
-    "imdb_id": "tt11503082",
-    "title": "Scissor Seven",
-    "fromSeason": 0,
-    "fromEpisode": 1
-  },
-  {
     "kitsu_id": 42521,
     "imdb_id": "tt9225320",
     "title": "Radiant",
@@ -30577,6 +30624,20 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 42401,
+    "imdb_id": "tt12555040",
+    "title": "Fire in His Fingertips",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 44016,
+    "imdb_id": "tt12555040",
+    "title": "Fire in His Fingertips",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 42614,
     "imdb_id": "tt11785582",
     "title": "Wave, Listen to Me!",
@@ -30817,27 +30878,6 @@
     "fromEpisode": 1
   },
   {
-    "kitsu_id": 42277,
-    "imdb_id": "tt11822984",
-    "title": "My Next Life as a Villainess: All Routes Lead to Doom!",
-    "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 43238,
-    "imdb_id": "tt11822984",
-    "title": "My Next Life as a Villainess: All Routes Lead to Doom!",
-    "fromSeason": 2,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 44910,
-    "imdb_id": "tt11822984",
-    "title": "My Next Life as a Villainess: All Routes Lead to Doom!",
-    "fromSeason": 0,
-    "fromEpisode": 8
-  },
-  {
     "kitsu_id": 45213,
     "imdb_id": "tt15447084",
     "title": "My Next Life as a Villainess: All Routes Lead to Doom! Movie"
@@ -30884,20 +30924,6 @@
     "imdb_id": "tt12675742",
     "title": "Umayon",
     "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 42401,
-    "imdb_id": "tt13099214",
-    "title": "Yubisaki kara Honki no Netsujou",
-    "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
-    "kitsu_id": 44016,
-    "imdb_id": "tt13099214",
-    "title": "Yubisaki kara Honki no Netsujou",
-    "fromSeason": 2,
     "fromEpisode": 1
   },
   {
@@ -31365,13 +31391,6 @@
     "fromEpisode": 10
   },
   {
-    "kitsu_id": 43240,
-    "imdb_id": "tt12694572",
-    "title": "Koi to Producer: Evol x Love",
-    "fromSeason": 1,
-    "fromEpisode": 1
-  },
-  {
     "kitsu_id": 43236,
     "imdb_id": "tt12706364",
     "title": "Ninja Collection",
@@ -31837,6 +31856,13 @@
     "imdb_id": "tt12220526",
     "title": "Girl Gaku. Hijiri Girls Square Gakuin",
     "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 43240,
+    "imdb_id": "tt12164008",
+    "title": "Mr Love: Queen's Choice",
+    "fromSeason": 1,
     "fromEpisode": 1
   },
   {
@@ -32514,7 +32540,7 @@
   },
   {
     "kitsu_id": 43653,
-    "imdb_id": "tt13173456",
+    "imdb_id": "tt13173144",
     "title": "Resident Evil: Infinite Darkness",
     "fromSeason": 1,
     "fromEpisode": 1
@@ -34023,8 +34049,8 @@
   },
   {
     "kitsu_id": 44451,
-    "imdb_id": "tt14523706",
-    "title": "Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten"
+    "imdb_id": "tt14521412",
+    "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht Rising-"
   },
   {
     "kitsu_id": 44494,
@@ -34098,16 +34124,16 @@
     "fromEpisode": 21
   },
   {
-    "kitsu_id": 45506,
-    "imdb_id": "tt15978212",
-    "title": "Paripi Koumei",
+    "kitsu_id": 44511,
+    "imdb_id": "tt15766292",
+    "title": "The Dawn of the Witch",
     "fromSeason": 1,
     "fromEpisode": 1
   },
   {
-    "kitsu_id": 44511,
-    "imdb_id": "tt15791550",
-    "title": "Mahotsukai Reimeiki",
+    "kitsu_id": 45506,
+    "imdb_id": "tt15978212",
+    "title": "Paripi Koumei",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -34540,8 +34566,8 @@
   },
   {
     "kitsu_id": 45031,
-    "imdb_id": "tt19873436",
-    "title": "Heroine Tarumono! Kiraware Heroine to Naisho no Oshigoto",
+    "imdb_id": "tt19801014",
+    "title": "Heroines Run the Show",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -36272,8 +36298,8 @@
   },
   {
     "kitsu_id": 46242,
-    "imdb_id": "tt30689225",
-    "title": "Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.",
+    "imdb_id": "tt30643982",
+    "title": "Fluffy Paradise",
     "fromSeason": 1,
     "fromEpisode": 1
   },
@@ -40122,7 +40148,7 @@
   },
   {
     "kitsu_id": 49207,
-    "imdb_id": "tt35014649",
+    "imdb_id": "tt33384612",
     "title": "Virgin Punk: Clockwork Girl"
   },
   {
