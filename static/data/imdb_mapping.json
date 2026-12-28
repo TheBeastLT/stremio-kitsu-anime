@@ -17252,6 +17252,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 51265,
+    "imdb_id": "tt3111906",
+    "title": "Yamishibai: Japanese Ghost Stories",
+    "fromSeason": 18,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 7843,
     "imdb_id": "tt3169640",
     "title": "Yozakura Quartet: Hana no Uta",
@@ -38799,6 +38806,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 50584,
+    "imdb_id": "tt28618556",
+    "title": "Lord of Mysteries",
+    "fromSeason": 2,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 50455,
     "imdb_id": "tt28618556",
     "title": "Lord of Mysteries",
@@ -39530,6 +39544,13 @@
     "imdb_id": "tt32550272",
     "title": "Kuroiwa Medaka ni Watashi no Kawaî ga Tsûjinai",
     "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 49744,
+    "imdb_id": "tt32550272",
+    "title": "Kuroiwa Medaka ni Watashi no Kawaî ga Tsûjinai",
+    "fromSeason": 2,
     "fromEpisode": 1
   },
   {
@@ -42564,6 +42585,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 50644,
+    "imdb_id": "tt41420609",
+    "title": "Love Live! Hasunosora Girls' High School Idol Club",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 50645,
     "imdb_id": "tt39123173",
     "title": "Love Live! Hasu no Sora Jogakuin School Idol Club: Bloom Garden Party"
@@ -42929,6 +42957,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 50855,
+    "imdb_id": "tt48281893",
+    "title": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 50863,
     "imdb_id": "tt36591286",
     "title": "The Square"
@@ -42937,6 +42972,13 @@
     "kitsu_id": 50864,
     "imdb_id": "tt32409947",
     "title": "Light Pillar"
+  },
+  {
+    "kitsu_id": 50866,
+    "imdb_id": "tt51298251",
+    "title": "Ghost Meets Gal!",
+    "fromSeason": 1,
+    "fromEpisode": 1
   },
   {
     "kitsu_id": 50873,
@@ -43286,6 +43328,13 @@
     "fromEpisode": 1
   },
   {
+    "kitsu_id": 51205,
+    "imdb_id": "tt48884174",
+    "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+    "fromSeason": 1,
+    "fromEpisode": 1
+  },
+  {
     "kitsu_id": 51207,
     "imdb_id": "tt43691483",
     "title": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
@@ -43392,5 +43441,20 @@
     "title": "Dao of the Bizarre Immortal",
     "fromSeason": 1,
     "fromEpisode": 1
+  },
+  {
+    "kitsu_id": 51277,
+    "imdb_id": "tt43515124",
+    "title": "Three Kingdoms: The Beginning"
+  },
+  {
+    "kitsu_id": 51287,
+    "imdb_id": "tt32333324",
+    "title": "Batman: Knightfall - Part 1: Knightfall"
+  },
+  {
+    "kitsu_id": 51288,
+    "imdb_id": "tt38807532",
+    "title": "Batman Knightfall Part 2: Knightquest"
   }
 ]
